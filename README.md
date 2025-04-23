@@ -6,6 +6,10 @@ This NodeJS Express server provides get har dump with GET request.
 sudo npm install
 ```
 
+```bash
+node server.js
+```
+
 ## Usage
 
 This endpoint returns all entries in har file in JSON format.
