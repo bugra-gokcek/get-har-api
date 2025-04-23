@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const harFilePath = path.join('/tmp', 'test.har');
+const harFilePath = path.join('/tmp', 'mitmdump.har');
 
 // Function to load the HAR file and return the entries
 function getHarData(after, callback) {
