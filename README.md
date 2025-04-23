@@ -2,9 +2,29 @@
 
 This NodeJS Express server provides get har dump with GET request. 
 
+### With Docker
+
+Build 
+
+```bash
+docker build -t get-har-api:latest .
+```
+
+Run 
+
+```bash
+docker run -d -p 3000:3000 -v /<your-har-file-folder>:/tmp get-har-api:latest #har dosyasının olduğu klasörü docker container'ın tmp dizinine bağlamalıyız
+```
+
+### Without Docker
+
+Build
+
 ```bash
 sudo npm install
 ```
+
+Run
 
 ```bash
 node server.js
